@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/my-product-store/static/css/main.c93f5ad8.css",
-    "main.js": "/my-product-store/static/js/main.f6cb4c13.js",
+    "main.js": "/my-product-store/static/js/main.8aef9858.js",
     "static/media/fontawesome-webfont.svg?v=4.7.0": "/my-product-store/static/media/fontawesome-webfont.c1e38fd9e0e74ba58f7a.svg",
     "static/media/fontawesome-webfont.eot": "/my-product-store/static/media/fontawesome-webfont.8b43027f47b20503057d.eot",
     "static/media/fontawesome-webfont.ttf?v=4.7.0": "/my-product-store/static/media/fontawesome-webfont.1e59d2330b4c6deb84b3.ttf",
@@ -9,10 +9,10 @@
     "static/media/fontawesome-webfont.woff2?v=4.7.0": "/my-product-store/static/media/fontawesome-webfont.20fd1704ea223900efa9.woff2",
     "index.html": "/my-product-store/index.html",
     "main.c93f5ad8.css.map": "/my-product-store/static/css/main.c93f5ad8.css.map",
-    "main.f6cb4c13.js.map": "/my-product-store/static/js/main.f6cb4c13.js.map"
+    "main.8aef9858.js.map": "/my-product-store/static/js/main.8aef9858.js.map"
   },
   "entrypoints": [
     "static/css/main.c93f5ad8.css",
-    "static/js/main.f6cb4c13.js"
+    "static/js/main.8aef9858.js"
   ]
 }
